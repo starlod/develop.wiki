@@ -26,3 +26,7 @@ vagrant ssh-config
 * プロビジョニングのみ再度実行します。（起動中のみ）
 vagrant provision
 ```
+
+## 参照
+
+- Atlas https://atlas.hashicorp.com/boxes/search?utm_source=vagrantcloud.com&vagrantcloud=1
