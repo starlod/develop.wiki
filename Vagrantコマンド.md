@@ -27,6 +27,34 @@ vagrant ssh-config
 vagrant provision
 ```
 
+### vagrant ssh-config
+
+```
+vagrant ssh-config --host [host-name] >> ~/.ssh/config
+ssh [host-name]
+```
+
+### vagrant snapshot
+
+単一スナップショット
+
+```
+* スナップショット作成
+vagrant snapshot push
+* スナップショット復元
+vagrant snapshot pop
+```
+
+複数(名前付き)スナップショット
+
+```
+* スナップショット作成
+vagrant snapshot save <スナップショット名>
+* スナップショット復元
+vagrant snapshot restore <スナップショット名>
+* 名前付きスナップショットの一覧
+vagrant snapshot list
+```
 ## 参照
 
 - Atlas https://atlas.hashicorp.com/boxes/search?utm_source=vagrantcloud.com&vagrantcloud=1
