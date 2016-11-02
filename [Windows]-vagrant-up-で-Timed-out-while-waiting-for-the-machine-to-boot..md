@@ -36,3 +36,12 @@ as well.
 If the box appears to be booting properly, you may want to increase
 the timeout ("config.vm.boot_timeout") value.
 ```
+
+1. puttygen.exeを起動
+2. 読込から`C:\Users\yuki\.vagrant.d\insecure_private_key`を読み込む
+3. 秘密鍵の保存を押下
+4. 鍵を守るためのパスフレーズなしで本当に保存するのですか？ はいを選択
+5. `C:\Users\yuki\.vagrant.d\insecure_private_key.ppk`と保存する
+
+
+https://git-for-windows.github.io/
