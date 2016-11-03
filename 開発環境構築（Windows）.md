@@ -28,6 +28,9 @@ ruby 2.3.1p112 (2016-04-26 revision 54768) [x86_64-darwin13]
 vagrant plugin install vagrant-vbguest
 vagrant plugin install vagrant-hostsupdater
 vagrant plugin list
+  vagrant-hostsupdater (1.0.2)
+  vagrant-share (1.1.5, system)
+  vagrant-vbguest (0.13.0)
 
 chef gem install knife-solo
 chef gem list | findstr "knife-solo berkshelf"
