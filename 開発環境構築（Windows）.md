@@ -44,8 +44,8 @@ chef gem list | findstr "knife-solo berkshelf"
 ```
 vagrant box update
 vagrant plugin update
-sudo chef gem update --no-document --system
-sudo chef gem update --no-document
+chef gem update --no-document --system
+chef gem update --no-document
 ```
 
 # destroy(Host)
