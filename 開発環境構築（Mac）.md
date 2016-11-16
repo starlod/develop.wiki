@@ -52,6 +52,9 @@ sudo chef gem update --no-document --system
 sudo chef gem update --no-document
 ```
 
+- インストール時は最新の状態なはずなので、アップデートは不要です。
+- ツール自体のアップデートは再度インストーラを落としてきてインストールする。
+
 # destroy(Host)
 
 ```
